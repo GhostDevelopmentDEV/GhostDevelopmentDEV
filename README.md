@@ -1,6 +1,6 @@
 ![](assets/banner.jpg)
 
-# Hi, I am GhostDEV (a.k.a. BotanMethod)
+# Hi, I am GhostDEV
 ---
 
 # My projects
