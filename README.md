@@ -1,4 +1,4 @@
-![](assets/banner.jpg)
+![](assets/github_banner222.png)
 
 # Hi, I am GhostDEV
 ---
